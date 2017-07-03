@@ -8,9 +8,9 @@ First off, we need to download the right packages. This project requires the fol
 The urdf file needs to be changed in order for the simulations to work.
 Enter the Following commands in the terminal to open the urdf file.
 
-    _roscd husky_description/urdf_
+    roscd husky_description/urdf
 
-    _sudo gedit husky.urdf.xacro_
+    sudo gedit husky.urdf.xacro
 
 Then look for the joint of the ur5_arm_base and change the origin values to the values shown below. 
 
@@ -25,11 +25,11 @@ Then look for the joint of the ur5_arm_base and change the origin values to the 
 
 Enter the following command in the terminal to start the simulations in gazebo and rviz (por is the package name).
 
-    _roslaunch por por_lvl2.launch_
+    roslaunch por por_lvl2.launch
 
 The following command runs the program to pick and place an object.
 
-    _rosrun por VeelWaypoints.py_
+    rosrun por VeelWaypoints.py
 
 
 ## Kinematics
