@@ -32,4 +32,4 @@ _rosrun por VeelWaypoints.py_
 
 To understand how the UR5 moves, the forward kinematics of the system were calculated.
 
-The results of this can be found in the Forward kinematics of the UR5 file.
+The results of this can be found in the [Forward kinematics of the UR5](https://github.com/peer52437/Husky-pick-place/blob/master/Forward%20kinematics%20of%20the%20UR5.docx) file.
