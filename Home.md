@@ -27,7 +27,7 @@ Then look for the joint of the ur5_arm_base and change the origin values to the 
 
 Enter the following command in the terminal to start the simulations in gazebo and rviz (por is the package name).
 
-    roslaunch por por_lvl2.launch
+    roslaunch por por_lvl3.launch
 
 The following command runs the program to pick and place an object.
 
