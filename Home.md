@@ -1,6 +1,7 @@
 # Welcome to the Husky-pick-place wiki!
 ## Downloading the required packages:
 First off, we need to download the right packages, we assume that ROS, Gazebo and RViz are already installed. This project requires the following packages:
+
     sudo apt-get install ros-indigo-husky-* && ros-indigo-ur-kinematics && ros-indigo-husky-ur5-moveit-config && ros-indigo-ur-description && ros-indigo-ros-planning && ros-indigo-turtlebot-rviz-launchers
 
 
