@@ -85,7 +85,7 @@ If the goal cannot be reached for whatever reason, it will give an error message
 	        self.goalReached = self.moveToGoal(self.xWaypoint_1, self.yWaypoint_1, self.zWaypoint_1, self.wWaypoint_1)
 		if (self.goalReached):
                 	rospy.loginfo("Grabbing stuff")
-			os.system('rosrun husky_control pos1_ur5')
+			os.system('rosrun por pos1_ur5')
 			rospy.loginfo("Stowing ur5")
 
 
@@ -95,7 +95,7 @@ If the goal cannot be reached for whatever reason, it will give an error message
             	self.goalReached = self.moveToGoal(self.xWaypoint_2, self.yWaypoint_2, self.zWaypoint_2, self.wWaypoint_2)
 		if (self.goalReached):
 			rospy.loginfo("Grabbing stuff")
-			os.system('rosrun husky_control pos1_ur5')
+			os.system('rosrun por pos1_ur5')
                 	rospy.loginfo("Stowing ur5")
 
 
@@ -121,7 +121,7 @@ If the goal cannot be reached for whatever reason, it will give an error message
 
             if (self.goalReached):
 		rospy.loginfo("Grabbing stuff")
-		os.system('rosrun husky_control pos1_ur5')
+		os.system('rosrun por pos1_ur5')
                 rospy.loginfo("Stowing ur5")
                 # rospy.spin()
 
@@ -138,7 +138,7 @@ If the goal cannot be reached for whatever reason, it will give an error message
 
             if (self.goalReached):
 		rospy.loginfo("Grabbing stuff")
-		os.system('rosrun husky_control pos1_ur5')
+		os.system('rosrun por pos1_ur5')
                 rospy.loginfo("Stowing ur5")
 
                 # rospy.spin()
@@ -165,7 +165,7 @@ If the goal cannot be reached for whatever reason, it will give an error message
                                                    self.wWaypoint_1)
 		if (self.goalReached):
                 	rospy.loginfo("Grabbing stuff")
-			os.system('rosrun husky_control pos1_ur5')
+			os.system('rosrun por pos1_ur5')
 			rospy.loginfo("Stowing ur5")
 
 
@@ -175,7 +175,7 @@ If the goal cannot be reached for whatever reason, it will give an error message
                                                    self.wWaypoint_2)
 		if (self.goalReached):
 			rospy.loginfo("Grabbing stuff")
-			os.system('rosrun husky_control pos1_ur5')
+			os.system('rosrun por pos1_ur5')
                 	rospy.loginfo("Stowing ur5")
 
 												   
@@ -185,7 +185,7 @@ If the goal cannot be reached for whatever reason, it will give an error message
 
                 if (self.goalReached):
                 	rospy.loginfo("Stowing ur5")
-			os.system('rosrun husky_control stow_ur5')
+			os.system('rosrun por stow_ur5')
                     # rospy.spin()
 
 
@@ -202,7 +202,7 @@ If the goal cannot be reached for whatever reason, it will give an error message
 
                 if (self.goalReached):
 			rospy.loginfo("Grabbing stuff")
-			os.system('rosrun husky_control pos1_ur5')
+			os.system('rosrun por pos1_ur5')
                  	rospy.loginfo("Stowing ur5")
 
                     # rospy.spin()
@@ -221,7 +221,7 @@ If the goal cannot be reached for whatever reason, it will give an error message
 
                 if (self.goalReached):
 			rospy.loginfo("Grabbing stuff")
-			os.system('rosrun husky_control pos1_ur5')
+			os.system('rosrun por pos1_ur5')
                     	rospy.loginfo("Stowing ur5")
 
                     # rospy.spin()
