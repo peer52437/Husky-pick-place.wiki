@@ -20,7 +20,7 @@ Next up is importing all the necessary libraries for this project to work. This 
     from actionlib_msgs.msg import *
     import os
 
-This piece of code will give the user a menu, where the user can individually call to three points, start, waypoint one and two. The next option is to perform a full round of these waypoints.
+This piece of code will give the user a menu, where the user can individually call to three points, start, waypoint one and two. The next option is to perform a full round of these waypoints. It will also return a number which will be used in the next code block.
 
     class map_navigation():
         def choose(self):
@@ -69,7 +69,8 @@ This is the initialization phase of the python script. It initializes the coordi
             choice = self.choose()
 
 
-Lalalalallalala
+After the choice has been made, the value of choice decides which snippet of code to enable. All of the if statements will send the coordinates to the robot, which will then use path planning to reach it's goal. WHen it has reached it's goal it will run the python script that moves the arm. This will either be in stow mode, where the arm will be during transport or in grabbing mode, where the robot is during pickup.
+If the goal cannot be reached for whatever reason, it will give an error message: Hard Luck!.
 
         if (choice == 0):
 
@@ -231,16 +232,17 @@ Lalalalallalala
                 else:
                     rospy.loginfo("Hard Luck!")
                     
-                
+If 'q' is pressed in the menu, the program will shut down and stop the robot.       
 
     def shutdown(self):
         # stop turtlebot
         rospy.loginfo("Quit program")
         rospy.sleep()
 
+This defines a client to send the coordinates to. It uses SimpleActionClient to make requests to the move_base server, which mvoes the robot.
+
     def moveToGoal(self, xGoal, yGoal, zGoal, wGoal):
 
-        # define a client for to send goal requests to the move_base server through a SimpleActionClient
         ac = actionlib.SimpleActionClient("move_base", MoveBaseAction)
 
         # wait for the action server to come up
@@ -274,12 +276,13 @@ Lalalalallalala
             rospy.loginfo("The robot failed to reach the destination")
             return False
 
+This is the main loop, this will call the functions described above.
 
-if __name__ == '__main__':
-    try:
+    if __name__ == '__main__':
+        try:
 
-        rospy.loginfo("You have reached the destination")
-        map_navigation()
-        rospy.spin()
-    except rospy.ROSInterruptException:
-rospy.loginfo("map_navigation node terminated.")
+            rospy.loginfo("You have reached the destination")
+            map_navigation()
+            rospy.spin()
+        except rospy.ROSInterruptException:
+    rospy.loginfo("map_navigation node terminated.")
