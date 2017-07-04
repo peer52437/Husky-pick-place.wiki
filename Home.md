@@ -29,7 +29,7 @@ Enter the following command in the terminal to start the simulations in gazebo a
 
     roslaunch por por_lvl3.launch
 
-The following command runs the program to pick and place an object.
+The following command runs the program to pick and place an object. The program is explained [here](https://github.com/peer52437/Husky-pick-place/wiki/VeelWaypoints.py).
 
     rosrun por VeelWaypoints.py
 
