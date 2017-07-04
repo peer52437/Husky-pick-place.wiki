@@ -39,3 +39,10 @@ The following command runs the program to pick and place an object. The program 
 To understand how the UR5 moves, the forward kinematics of the system were calculated.
 
 The results of this can be found in the [Forward kinematics of the UR5](https://github.com/peer52437/Husky-pick-place/blob/master/Forward%20kinematics%20of%20the%20UR5.docx) file.
+
+## The path planning
+The project uses the Navigation stack that is implemented in ROS. This stack uses Dijkstra's algorithm for path planning. This algorithm will calculate the shortest path based on the initial pose and the goal pose. It will calulate step by step every possible path and determines the shortest. 
+
+![alt text](https://upload.wikimedia.org/wikipedia/commons/2/23/Dijkstras_progress_animation.gif "Dijkstra's Algorithm")
+
+The localization in this project is done using Adaptive Monte Carlo Localization. This localization algorithm will determine its location based on odomotery and laserscan data. It compares this data to the known map and calculates it's position based on this.
