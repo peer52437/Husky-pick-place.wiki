@@ -29,6 +29,11 @@ Enter the following command in the terminal to start the simulations in gazebo a
 
     roslaunch por por_lvl3.launch
 
+To visualize a frame that represents the object, the following line needs to be entered in the terminal.
+For this you will also need to add the tf in RViz.
+
+    rosrun por create_tf.py
+
 The following command runs the program to pick and place an object. The program is explained [here](https://github.com/peer52437/Husky-pick-place/wiki/VeelWaypoints.py).
 
     rosrun por VeelWaypoints.py
